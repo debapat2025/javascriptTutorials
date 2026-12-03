@@ -1,0 +1,89 @@
+*{
+    margin:0;
+  
+}
+
+
+
+#cssbox{
+    height: 300px;
+    width: 300px;
+    margin:50px;
+    padding:50px;
+    background-color: red;
+    border:10px solid black
+}
+
+/* without box sidze border box pdding plus border width is also added with content width and height but with box sizing border box padding and border width is not added with content width and height
+ */
+ #box1{
+  height: 100px;
+    width: 300px;
+    border : 1px solid blue;
+    margin-bottom:20px
+}
+
+#box2{
+  height: 100px;
+    width: 300px;
+    padding: 50px;
+    border : 1px solid red;
+    box-sizing:border-box 
+}
+
+
+/* combine seclector */
+
+
+
+section:hover p {
+  color: red;
+}
+
+
+/* section > p, section + p */
+
+/* section ~ p{
+    color: red;
+} */
+
+p {
+  color: blue;
+}
+
+/* CSS Pseudo-class Selectors 
+selector:pseudo-class {
+    property: value;
+}
+hover, active, focus, visited, link, first-child, last-child, nth-child(n), nth-of-type(n), not(selector), empty, checked, disabled, enabled */
+
+li:first-child {
+    color: red;
+}
+
+li:last-child {
+    color: green;
+}
+
+li:nth-child(odd) {
+    background-color: rgb(206, 115, 29);
+}
+
+/* Pseudo-element */
+li::first-letter {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+*::selection {
+    background-color: yellow;
+    color: red;
+}
+
+li::before {
+    content: "🔥 ";
+}
+
+li::after {
+    content: " 🚀";
+}

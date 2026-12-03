@@ -1,0 +1,35 @@
+<p>signin works!</p>
+<h1>{{title}}</h1>
+<!-- property binidning -->
+<img [src]="imageUrl" alt="Sign in graphic" />
+<button [disabled]="isDisabled">Sign In</button>
+
+<input [value]="userName"/>
+
+<!-- <div [class.active]="isActive">It is dive</div> -->
+
+<div [style.width.px]="boxWidth" [style.background-color]="bgcolor">It is dive</div>
+
+
+
+<h2>Event binding</h2>
+<button (click)="increment()">Increment</button>
+<p>count: {{count}}</p>
+
+<button (click)="showEvent($event)">Show event</button>
+
+<input type="text" (input)="setusername($event.target.value)"/>
+<p>username:{{username}}</p>
+
+
+<button (click)="decrement()">Decrement</button>
+<p>count: {{newcount()}}</p>
+
+
+<form (submit)="handleSubmit($event)">
+  <input type="text" name="username" placeholder="Enter username" />
+  <input type="password" name="password" placeholder="Enter password" />
+  <button type="submit">Submit</button>
+
+  </form>
+
